@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f5f5f5;
+        padding: 20px;
+      }
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      }
+      .header {
+        background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+        color: white;
+        padding: 40px 20px;
+        text-align: center;
+      }
+      .header h1 {
+        font-size: 28px;
+        margin: 0;
+        font-weight: 600;
+      }
+      .content {
+        padding: 40px 20px;
+        color: #333;
+        line-height: 1.6;
+      }
+      .content p {
+        margin: 15px 0;
+        font-size: 14px;
+      }
+      .button {
+        display: inline-block;
+        background-color: #4CAF50;
+        color: white;
+        padding: 12px 30px;
+        text-decoration: none;
+        border-radius: 5px;
+        margin: 20px 0;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .button:hover {
+        background-color: #45a049;
+      }
+      .info-box {
+        background-color: #f0f8ff;
+        border-left: 4px solid #4CAF50;
+        padding: 15px;
+        margin: 20px 0;
+        border-radius: 3px;
+        font-size: 13px;
+      }
+      .footer {
+        background-color: #f9f9f9;
+        padding: 20px;
+        text-align: center;
+        border-top: 1px solid #eee;
+        font-size: 12px;
+        color: #666;
+      }
+      .footer p {
+        margin: 5px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Welcome to GOTRIKE</h1>
+      </div>
+      <div class="content">
+        <p>Hi {{firstName}},</p>
+        <p>Thank you for signing up! Please verify your email address to activate your account.</p>
+        <p>Enter the following 6-digit code in the app:</p>
+        <div style="text-align: center; margin: 30px 0; padding: 20px; background-color: #f0f8ff; border-radius: 8px; border: 2px dashed #4CAF50;">
+          <span style="font-size: 36px; font-weight: 700; letter-spacing: 8px; color: #2e7d32; font-family: monospace;">{{verificationCode}}</span>
+        </div>
+        <p>Alternatively, click the button below to verify directly:</p>
+        <a href="{{verificationLink}}" class="button">Verify Email</a>
+        <div class="info-box">
+          <strong>Or copy this link:</strong><br>
+          {{verificationLink}}
+        </div>
+        <p><strong>⏱️ This code will expire in 24 hours.</strong></p>
+        <p>If you didn't create this account, please ignore this email.</p>
+      </div>
+      <div class="footer">
+        <p>&copy; 2024 GOTRIKE. All rights reserved.</p>
+        <p><a href="https://gotrike.com" style="color: #4CAF50; text-decoration: none;">Visit our website</a></p>
+      </div>
+    </div>
+  </body>
+</html>
